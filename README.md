@@ -64,19 +64,40 @@ The goal is to identify distinct customer groups based on their **age, annual in
 
 ---
 
-<pre> ```python import pandas as pd import seaborn as sns import matplotlib.pyplot as plt df = pd.read_csv('Mall_Customers.csv') sns.scatterplot(data=df, x='Annual Income (k$)', y='Spending Score (1-100)') plt.show() ``` </pre>
 
-
-## 📈 Key Results & Insights
+## 📊 Key Insights from Clustering
 - Identified **5 distinct customer clusters** with unique age–income–spending characteristics.  
-- Found that:
-  - Young high-income customers form a key spending group.  
-  - Mid-aged customers tend to have stable but moderate spending habits.  
-  - Some clusters represent budget-conscious customers despite higher income.  
+Below are the main customer segments identified through K-Means clustering:
 
-These insights can help businesses personalize marketing, offer targeted promotions, and enhance customer retention.
+### 🧍‍♂️🧍‍♀️ Cluster 0 – Mature, Balanced Spenders  
+- Moderate Age (~55), balanced Income and Spending.  
+- Represents steady, reliable customers with consistent buying behavior.  
+- **Strategy:** Maintain engagement through loyalty rewards and personalized offers.
 
 ---
 
-## 📂 Repository Structure
+### 💎 Cluster 1 – Young, High-Income, High-Spending Trendsetters  
+- Relatively younger group with very high income and high spending score.  
+- Represents premium shoppers — key drivers of profit.  
+- **Strategy:** Focus on exclusivity — premium memberships, early access to collections.
+
+---
+
+### 🎯 Cluster 2 – Young, Average Income, High Spending  
+- Younger audience with mid-range income but very active spending behavior.  
+- Indicates aspirational buyers who value experience and trends.  
+- **Strategy:** Target through social media, seasonal offers, and influencer campaigns.
+
+---
+
+### 😴 Cluster 3 – Older, Low Income, Low Spending  
+- Higher average age, lowest income and spending levels.  
+- Conservative buyers with minimal engagement.  
+- **Strategy:** Use awareness campaigns or family offers; low marketing priority.
+
+---
+
+### 💼 Cluster 4 – Mid-Age, High Income, Low Spending  
+- Good income but low spending score, suggesting savings-oriented or selective shoppers.  
+- **Strategy:** Upsell through trust-building, product quality, and value-based promotions.
 
