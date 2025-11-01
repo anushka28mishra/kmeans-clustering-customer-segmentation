@@ -64,6 +64,9 @@ The goal is to identify distinct customer groups based on their **age, annual in
 
 ---
 
+<pre> ```python import pandas as pd import seaborn as sns import matplotlib.pyplot as plt df = pd.read_csv('Mall_Customers.csv') sns.scatterplot(data=df, x='Annual Income (k$)', y='Spending Score (1-100)') plt.show() ``` </pre>
+
+
 ## 📈 Key Results & Insights
 - Identified **5 distinct customer clusters** with unique age–income–spending characteristics.  
 - Found that:
@@ -76,4 +79,4 @@ These insights can help businesses personalize marketing, offer targeted promoti
 ---
 
 ## 📂 Repository Structure
-# kmeans-clustering-customer-segmentation
+
