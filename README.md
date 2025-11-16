@@ -1,12 +1,24 @@
 # 🛍️ Customer Segmentation using K-Means Clustering
 
-## 📘 Project Overview
+---
+## 📌 Table of Contents
+- <a href="#project-overview">Projrct Overview</a>
+- <a href="#project-objectives">Project Objectives</a>
+- <a href="#dataset-information">Dataset Information</a>
+- <a href="#tools--technologies-used">Tools & Technologies Used</a>
+- <a href="#methodology">Methodology</a>
+- <a href="#key-insights-from-clustering">Key Insights from Clustering</a>
+- <a href="#author--contact">Author & Contact</a>
+
+---
+<h2><a class="anchor" id="project-overview"></a>Project Overview</h2>
+
 This project performs customer segmentation analysis using **K-Means clustering** on Mall Customer data from Kaggle.  
 The goal is to identify distinct customer groups based on their **age, annual income, and spending behavior** to help businesses target their marketing strategies effectively.
 
 ---
+<h2><a class="anchor" id="project-objectives"></a>Project Objectives</h2>
 
-## 🎯 Project Objectives
 1. Load and explore the customer dataset  
 2. Perform data cleaning and preprocessing  
 3. Conduct Exploratory Data Analysis (EDA)  
@@ -16,8 +28,8 @@ The goal is to identify distinct customer groups based on their **age, annual in
 7. Provide actionable business insights  
 
 ---
+<h2><a class="anchor" id="dataset-information"></a>Dataset Information</h2>
 
-## 📊 Dataset Information
 - **Source:** [Kaggle - Customer Segmentation Tutorial in Python](https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python/data)
 - **File used:** `Mall_Customers.csv`
 - **Features:**
@@ -28,8 +40,8 @@ The goal is to identify distinct customer groups based on their **age, annual in
   - `Spending Score (1–100)` – Score assigned based on customer behavior and spending nature  
 
 ---
+<h2><a class="anchor" id="tools--technologies-used"></a>Tools & Technologies Used</h2>
 
-## ⚙️ Tools & Technologies Used
 - **Programming Language:** Python  
 - **Libraries:**  
   `pandas`, `numpy`, `matplotlib`, `seaborn`, `scikit-learn`  
@@ -37,8 +49,8 @@ The goal is to identify distinct customer groups based on their **age, annual in
 - **Visualization Tools:** Matplotlib, Seaborn  
 
 ---
+<h2><a class="anchor" id="methodology"></a>Methodology</h2>
 
-## 🔍 Methodology
 1. **Data Cleaning:**  
    - Checked for missing values and data types  
    - Verified categorical and numerical distributions  
@@ -63,9 +75,10 @@ The goal is to identify distinct customer groups based on their **age, annual in
    - Created visual insights for age, gender, income, and spending distribution per cluster  
 
 ---
+<h2><a class="anchor" id="key-insights-from-clustering"></a>Key Insights from Clustering</h2>
 
 
-## 📊 Key Insights from Clustering
+
 - Identified **5 distinct customer clusters** with unique age–income–spending characteristics.  
 Below are the main customer segments identified through K-Means clustering:
 
@@ -101,3 +114,10 @@ Below are the main customer segments identified through K-Means clustering:
 - Good income but low spending score, suggesting savings-oriented or selective shoppers.  
 - **Strategy:** Upsell through trust-building, product quality, and value-based promotions.
 
+---
+<h2><a class="anchor" id="author--contact"></a>Author & Contact</h2>
+
+**Anushka Mishra**  
+Data Analyst  
+📧 Email: anushka28mishra@gmail.com  
+🔗 [LinkedIn](https://www.linkedin.com/in/anushka-mishra-a084121b4/)  
